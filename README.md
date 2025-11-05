@@ -849,7 +849,7 @@ SOFTWARE.
 *[Your Name]*
 
 - 📧 *Email*: [523ec0005@iiitk.ac.in]
-- 🐱 *GitHub*: [github.com/abhigna](https://github.com/Lathika-2006)
+- 🐱 *GitHub*: [github.com/Lathika-2006](https://github.com/Lathika-2006)
 - 🎓 *Institution*: Indian Institute of Information Technology Design and Manufacturing, Kurnool
 
 For technical inquiries, collaboration opportunities, or project-related questions, please feel free to reach out through any of the above channels.
